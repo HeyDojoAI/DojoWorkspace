@@ -164,7 +164,6 @@ Thank you to <kbd>AM</kbd>, <kbd>FR</kbd>, <kbd>LS</kbd>, <kbd>RW</kbd>, <kbd>CG
 
 - Website: [https://heydojo.ai](https://heydojo.ai)
 - X: [@HeyDojoAI](https://x.com/HeyDojoAI)
-- GitHub: [HeyDojoAI/DojoWorkspace](https://github.com/HeyDojoAI/DojoWorkspace)
 - YouTube: [@HeyDojo](https://www.youtube.com/@HeyDojo)
 - LinkedIn: [HeyDojo](https://www.linkedin.com/company/heydojo/)
 
@@ -176,7 +175,7 @@ This repository is the public home for product visibility, issues, and benchmark
 
 ---
 
-[HeyDojo AI](https://heydojo.ai) — creator of [Dojo Workspace](https://github.com/HeyDojoAI/DojoWorkspace), your AI workspace for building, learning, and getting things done.
+[HeyDojo AI](https://heydojo.ai) — creator of Dojo Workspace, your AI workspace for building, learning, and getting things done.
 
 🚀 Created with [Dojo](https://heydojo.ai) ⛩️
 
