@@ -43,6 +43,15 @@ The goal is simple: close the gap between knowing what you want and actually get
 - **Full communication** — listen, interrupt, pause, or switch to typing at any moment, without losing the thread.
 - **Your voice, your setup** — pick your microphone and voice, and each lane keeps its own name and face.
 
+## Onboarding: get walked through a new project
+
+New to a codebase? Load the project in one panel and start a Talk. Dojo walks you through it out loud, like a teammate giving you the tour on your first day.
+
+- **Project on one side, guide on the other** — the code stays open in one panel while Talk explains it in the other.
+- **A guided tour** — what the project does, how it's laid out, where the important parts live, and how to run it.
+- **Ask as you go** — stop and ask "what does this do?" or "why is it built this way?" at any point, and get an answer about your actual project.
+- **Learn by doing** — move from the tour to your first change with Dojo beside you.
+
 ## Dojo Solo and Duo: one or two lanes
 
 Dojo Workspace supports **Solo and Duo lanes**: work in one focused lane or use two independent Dojo lanes side by side.
