@@ -32,6 +32,17 @@ It brings together:
 
 The goal is simple: close the gap between knowing what you want and actually getting it built.
 
+## Talk: one on one, or a round table
+
+<img alt="Dojo Talk with Ava and Sam side by side" src="images/dojo-talk.png" width="100%" style="border-radius: 12px; border: none; outline: none;">
+
+**Talk** turns Dojo into a real conversation. Speak naturally and Dojo answers out loud, face to face, with an avatar that listens, speaks, and blinks while you talk.
+
+- **One on one** — sit down with Ava or Sam and talk the work through, hands free.
+- **Round table** — bring both lanes into the same conversation, so two Dojos can hear you, answer you, and build on each other.
+- **Full communication** — listen, interrupt, pause, or switch to typing at any moment, without losing the thread.
+- **Your voice, your setup** — pick your microphone and voice, and each lane keeps its own name and face.
+
 ## Dojo Solo and Duo: one or two lanes
 
 Dojo Workspace supports **Solo and Duo lanes**: work in one focused lane or use two independent Dojo lanes side by side.
